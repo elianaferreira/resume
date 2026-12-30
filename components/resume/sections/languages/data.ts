@@ -3,7 +3,11 @@ import type { LanguagesData } from "./types";
 export const languagesData: LanguagesData = [
   {
     name: "Spanish",
-    level: "C2 - Bilingual",
+    level: "Native",
+  },
+  {
+    name: "Guarani",
+    level: "Native",
   },
   {
     name: "English",
